@@ -24,10 +24,9 @@ public class Task {
     private LocalDateTime updateAt;
 
 
-    public Task() {
-    }
+    public Task() {}
 
-    public Task( String tittle, String description) {
+    public Task(String tittle, String description) {
         this.title = tittle;
         this.description = description;
         this.createAt = LocalDateTime.now();
